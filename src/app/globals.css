@@ -29,6 +29,8 @@
   --container: 1368px;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --focus: var(--gold-bright);
+  --display-weight: 650;
+  --display-opsz: 28;
   --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.62'/%3E%3C/svg%3E");
 }
 
@@ -56,6 +58,7 @@ body {
   color: var(--text-on-dark);
   font-family: var(--font-sans);
   font-size: 16px;
+  font-weight: 450;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -191,16 +194,16 @@ section[id] {
 
 .display {
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: var(--display-weight);
   letter-spacing: -0.025em;
   line-height: 0.98;
   text-wrap: balance;
-  font-variation-settings: "opsz" 96;
+  font-variation-settings: "opsz" var(--display-opsz);
 }
 
 .display em {
   font-style: italic;
-  font-weight: 500;
+  font-weight: inherit;
   letter-spacing: -0.03em;
 }
 
@@ -442,7 +445,8 @@ section[id] {
   color: var(--cream);
   font-family: var(--font-display);
   font-size: 25px;
-  font-weight: 600;
+  font-variation-settings: "opsz" 28;
+  font-weight: 650;
   letter-spacing: 0.06em;
   line-height: 1;
   text-transform: uppercase;
@@ -585,7 +589,8 @@ section[id] {
   color: var(--cream);
   font-family: var(--font-display);
   font-size: clamp(2rem, 7.5vw, 2.85rem);
-  font-weight: 500;
+  font-variation-settings: "opsz" 28;
+  font-weight: 600;
   letter-spacing: -0.015em;
   line-height: 1.05;
   transition: color 0.25s ease;
@@ -882,7 +887,8 @@ section[id] {
 .hero__tag-name {
   font-family: var(--font-display);
   font-size: clamp(1.45rem, 2vw, 1.8rem);
-  font-weight: 500;
+  font-variation-settings: "opsz" 28;
+  font-weight: 600;
   line-height: 1.1;
 }
 
@@ -980,7 +986,8 @@ section[id] {
   font-family: var(--font-display);
   font-size: clamp(2.4rem, 3.8vw, 3.5rem);
   font-variant-numeric: tabular-nums;
-  font-weight: 500;
+  font-variation-settings: "opsz" 28;
+  font-weight: 650;
   letter-spacing: -0.02em;
   line-height: 1;
 }
@@ -1092,7 +1099,7 @@ section[id] {
 .experience__seal-mark {
   font-family: var(--font-display);
   font-size: 5.2cqw;
-  font-weight: 600;
+  font-weight: 700;
   line-height: 0.78;
 }
 
@@ -1262,7 +1269,8 @@ section[id] {
 .menu__visual-name {
   font-family: var(--font-display);
   font-size: clamp(2rem, 2.8vw, 2.75rem);
-  font-weight: 500;
+  font-variation-settings: "opsz" 28;
+  font-weight: 600;
   letter-spacing: -0.015em;
   line-height: 1;
 }
@@ -1292,7 +1300,8 @@ section[id] {
   color: var(--cream);
   font-family: var(--font-display);
   font-size: clamp(1.6rem, 2.1vw, 2rem);
-  font-weight: 500;
+  font-variation-settings: "opsz" 28;
+  font-weight: 650;
   letter-spacing: -0.01em;
   line-height: 1.1;
 }
@@ -1343,7 +1352,8 @@ section[id] {
   color: var(--cream);
   font-family: var(--font-display);
   font-size: clamp(1.45rem, 2vw, 1.85rem);
-  font-weight: 500;
+  font-variation-settings: "opsz" 28;
+  font-weight: 600;
   letter-spacing: -0.01em;
   line-height: 1.15;
   transition: color 0.25s ease;
@@ -1698,7 +1708,8 @@ section[id] {
   font-family: var(--font-display);
   font-size: clamp(1.5rem, 2vw, 1.85rem);
   font-style: italic;
-  font-weight: 500;
+  font-variation-settings: "opsz" 28;
+  font-weight: 600;
   line-height: 1.1;
 }
 
@@ -1707,7 +1718,8 @@ section[id] {
   color: var(--ink);
   font-family: var(--font-display);
   font-size: clamp(1.35rem, 1.7vw, 1.6rem);
-  font-weight: 600;
+  font-variation-settings: "opsz" 28;
+  font-weight: 650;
   line-height: 1.15;
 }
 
@@ -1780,7 +1792,8 @@ section[id] {
   color: var(--cream);
   font-family: var(--font-display);
   font-size: 23px;
-  font-weight: 600;
+  font-variation-settings: "opsz" 28;
+  font-weight: 650;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -1821,7 +1834,8 @@ section[id] {
   color: var(--cream);
   font-family: var(--font-display);
   font-size: clamp(1.85rem, 2.45vw, 2.5rem);
-  font-weight: 500;
+  font-variation-settings: "opsz" 28;
+  font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.08;
   text-wrap: balance;
@@ -2058,7 +2072,8 @@ section[id] {
   color: var(--cream);
   font-family: var(--font-display);
   font-size: 19px;
-  font-weight: 500;
+  font-variation-settings: "opsz" 28;
+  font-weight: 600;
   letter-spacing: 0.01em;
 }
 
@@ -2865,6 +2880,10 @@ section[id] {
 @media (max-width: 360px) {
   .visit__btn-detail {
     display: none;
+  }
+
+  .booking .display {
+    font-size: 2.2rem;
   }
 
   .menu__item-name {

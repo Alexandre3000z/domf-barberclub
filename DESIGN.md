@@ -1,6 +1,6 @@
 # Design System — Dom F Barber Club
 
-> Sistema sintetizado para a landing page da Dom F Barber Club. Une a identidade verde-floresta e dourada da marca a uma direção editorial de clube privado: fotografia real do atendimento, tipografia serifada de alto contraste, muito respiro e dourado usado com parcimônia.
+> Sistema sintetizado para a landing page da Dom F Barber Club. Une a identidade verde-floresta e dourada da marca a uma direção editorial de clube privado: fotografia real do atendimento, tipografia serifada de traços encorpados, muito respiro e dourado usado com parcimônia.
 
 ## 1. Tema visual e atmosfera
 
@@ -11,7 +11,7 @@ A Dom F é uma barbearia premium em Fortaleza. O site deveria parecer um clube p
 3. **Papel quente** (creme e areia) em duas seções editoriais para descansar a vista e valorizar a fotografia.
 4. **Bloco de ouro maciço** apenas na seção de agendamento, criando um clímax cromático antes do rodapé escuro.
 
-A tipografia faz o trabalho pesado: títulos em **Bodoni Moda Variable** (serifa didone de alto contraste, com itálicos expressivos) e interface em **Manrope Variable** (sans humanista, limpa e legível em tamanhos pequenos). As formas são predominantemente retas, com raio máximo de 4px em cartões e 3px em imagens; botões primários têm cantos quase vivos (2px), e as etiquetas de categoria usam pílula (999px) como único contraponto arredondado.
+A tipografia faz o trabalho pesado: títulos em **Bodoni Moda Variable** (serifa didone de traços encorpados, com itálicos expressivos) e interface em **Manrope Variable** (sans humanista, limpa e legível em tamanhos pequenos). As formas são predominantemente retas, com raio máximo de 4px em cartões e 3px em imagens; botões primários têm cantos quase vivos (2px), e as etiquetas de categoria usam pílula (999px) como único contraponto arredondado.
 
 **Palavra-chave:** clube privado, editorial, quente, preciso, noturno.
 
@@ -58,8 +58,8 @@ A tipografia faz o trabalho pesado: títulos em **Bodoni Moda Variable** (serifa
 
 ### Famílias
 
-- **Display:** `"Bodoni Moda Variable"`, fallback `"Bodoni MT", Didot, "Times New Roman", serif`. Peso 500/600, itálico 500. `font-variation-settings: "opsz" 96`.
-- **Texto e UI:** `"Manrope Variable"`, fallback system-ui. Pesos 500–700.
+- **Display:** `"Bodoni Moda Variable"`, fallback `"Bodoni MT", Didot, "Times New Roman", serif`. Peso **650** nos títulos (600 em nomes e subtítulos), itálico herda o peso do título. Eixo óptico fixado em `"opsz" 28` (`--display-opsz`) para engrossar os traços finos e afastar a aparência frágil do opsz alto.
+- **Texto e UI:** `"Manrope Variable"`, fallback system-ui. Pesos 450 (corpo), 500–600 (apoio e etiquetas) e 700 (botões e micro-rótulos).
 - Carregamento local via `@fontsource-variable/bodoni-moda/opsz.css`, `opsz-italic.css` e `@fontsource-variable/manrope` em `src/app/layout.tsx`. Sem requisições a fontes externas em runtime.
 
 ### Hierarquia
@@ -68,9 +68,9 @@ A tipografia faz o trabalho pesado: títulos em **Bodoni Moda Variable** (serifa
 | --- | --- | --- | --- | --- |
 | H1 do herói | `.hero__title` | `clamp(3.35rem, 6.35vw, 6.55rem)` → `clamp(3rem, 14.6vw, 4.1rem)` | 0.92–0.95 | Duas linhas; segunda em itálico dourado; entrada por máscara |
 | H2 de seção | `.display` | `clamp(2.8rem, 5vw, 4.9rem)` → `clamp(2.45rem, 11.2vw, 3.35rem)` | 0.98 | Uma palavra/frase em itálico por título |
-| Título de cartão | `.booking-card__headline` | `clamp(1.85rem, 2.45vw, 2.5rem)` | 1.08 | Bodoni 500 |
+| Título de cartão | `.booking-card__headline` | `clamp(1.85rem, 2.45vw, 2.5rem)` | 1.08 | Bodoni 600, opsz 28 |
 | Nome de serviço | `.menu__item-name` | `clamp(1.45rem, 2vw, 1.85rem)` | 1.15 | Nome e duração; valores não são exibidos no site |
-| Subtítulo de passo | `.steps__title` | `clamp(1.35rem, 1.7vw, 1.6rem)` | 1.15 | Bodoni 600 |
+| Subtítulo de passo | `.steps__title` | `clamp(1.35rem, 1.7vw, 1.6rem)` | 1.15 | Bodoni 650, opsz 28 |
 | Número de passo | `.steps__num` | `clamp(1.5rem, 2vw, 1.85rem)` | 1.1 | Itálico verde |
 | Lead | `.hero__lead`, `.experience__lead` | 16–20px | 1.62–1.72 | Manrope 500, `text-wrap: pretty` |
 | Corpo | parágrafos | 13.5–16px | 1.65–1.8 | Manrope 400–500 |
@@ -202,6 +202,8 @@ A tipografia faz o trabalho pesado: títulos em **Bodoni Moda Variable** (serifa
 --cream: #f4efe5;
 --sand: #e9e2d4;
 --font-display: "Bodoni Moda Variable", serif;
+--display-weight: 650;
+--display-opsz: 28;
 --font-sans: "Manrope Variable", sans-serif;
 --focus: var(--gold-bright);
 ```
